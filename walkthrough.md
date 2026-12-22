@@ -105,10 +105,21 @@ Out (for now):
 3. Real content (projects and images)
 4. About page
 
+**V0 open decisions** (settle when the step they depend on is done):
+- **Nav "Home":** keep it, or let the logo link home instead? (after logo)
+- **Current-page color:** try a complementary color instead of 50% lighter
+  for the current nav item. (after splash animation)
+- **Footer arrow:** replace ↑ with a custom-drawn one. (after logo)
+- **Title arrow:** keep Minion's `→` or try an alternative. (anytime)
+
 ## Status
-_Last updated: 2026-10-18_
+_Last updated: 2026-12-21_
 - Live: https://destinee-archive.vercel.app (auto-deploys on push to `main`; tests gate each deploy)
-- Current step: MVP done
+- Current step: V0.1 Logo (research/creation in Adobe; mentor prompt in a
+  separate chat, saved in Destinee's notes). `public/logo.svg` is ready;
+  next in code: `feat/logo` branch, including the full rename to
+  "Bath Water Archive". Illustrator files in `design/` are git-ignored, so
+  back them up elsewhere.
 - Notes: Visits to `/` open with a 2.5s splash (click or key skips).
   Titles open `/projects/<slug>`; one shared page for now. Nav and titles
   fade on hover. About has placeholder bio, 4 contacts and an empty space
