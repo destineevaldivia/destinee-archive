@@ -1,7 +1,7 @@
 # CLAUDE.md — how we work in this repo
 
 ## Project
-Destinee Archive: a personal creative archive site (photography, film, fashion
+Bath Water Archive: a personal creative archive site (photography, film, fashion
 illustration). Minimal, editorial aesthetic. React + Vite.
 Design reference: Figma frames exported as PNGs in `design/`.
 Plan, status and decisions live in `walkthrough.md`. Read it at the start of

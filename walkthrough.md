@@ -1,4 +1,4 @@
-# Walkthrough — Destinee Archive
+# Walkthrough — Bath Water Archive
 
 Your guide: how a session runs, what each command does, the MVP plan, and
 what's been decided. `CLAUDE.md` is the rulebook for Claude; this file is yours.
@@ -115,16 +115,14 @@ Out (for now):
 ## Status
 _Last updated: 2026-12-21_
 - Live: https://destinee-archive.vercel.app (auto-deploys on push to `main`; tests gate each deploy)
-- Current step: V0.1 Logo (research/creation in Adobe; mentor prompt in a
-  separate chat, saved in Destinee's notes). `public/logo.svg` is ready;
-  next in code: `feat/logo` branch, including the full rename to
-  "Bath Water Archive". Illustrator files in `design/` are git-ignored, so
-  back them up elsewhere.
+- Current step: V0.1 Logo, on `feat/logo`: logo and rename built; next is
+  the Vercel preview check, then merge. Illustrator files in `design/` are
+  git-ignored, so back them up elsewhere.
 - Notes: Visits to `/` open with a 2.5s splash (click or key skips).
   Titles open `/projects/<slug>`; one shared page for now. Nav and titles
   fade on hover. About has placeholder bio, 4 contacts and an empty space
   reserved for a future animation. Below 840px, rows and contacts stack
-  and the title shrinks to 36px. Colors are eyeballed; swap in exact hex
+  and the logo shrinks from 420px to 280px. Colors are eyeballed; swap in exact hex
   from Figma. `design/Hero.png` removed (export was blank).
   **To check:** Adobe Fonts may restrict domains. If the title falls back
   to a plain serif (localhost or the live site), add the domain in the web
@@ -132,6 +130,12 @@ _Last updated: 2026-12-21_
 
 ## Decisions log
 <!-- Context / Decision / Why. Newest at top. -->
+- **Logo and name:** The logo says "Bath Water archive" and its bubble (the
+  "i" dot) will be animated later → site renamed to Bath Water Archive, logo
+  inlined as SVG in `src/Logo.jsx`, `#bubble` id kept → CSS can reach single
+  parts, which an `<img>` doesn't allow. Original export: `design/logo.svg`
+  (its "v" and Bath "a" are doubled; fixed in `Logo.jsx`). URL and repo
+  name stay for now.
 - **Wayfinding:** On phones nothing hovers, so links and position weren't
   obvious → titles end in `→` (Minion glyph), carousel shows `1/4` with the
   current number lighter, nav marks the current page lighter (Home stays

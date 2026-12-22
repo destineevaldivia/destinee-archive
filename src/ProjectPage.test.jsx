@@ -20,7 +20,7 @@ test('clicking a project title opens that project page', () => {
   vi.useFakeTimers()
   renderAt('/')
   // Skip the splash: click it, then let the fade finish
-  fireEvent.click(screen.getByRole('heading', { name: 'Destinee Archive' }))
+  fireEvent.click(screen.getByRole('heading', { name: 'Bath Water Archive' }))
   act(() => vi.advanceTimersByTime(500))
   vi.useRealTimers()
 
