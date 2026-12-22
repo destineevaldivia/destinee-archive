@@ -26,7 +26,7 @@ function homeIsShowing() {
 
 test('arriving at home shows the splash first', () => {
   renderAt('/')
-  expect(screen.getByRole('heading', { name: 'Destinee Archive' })).toBeTruthy()
+  expect(screen.getByRole('heading', { name: 'Bath Water Archive' })).toBeTruthy()
   expect(homeIsShowing()).toBe(false)
 })
 
@@ -40,7 +40,7 @@ test('the splash hands over to home after its time is up', () => {
 
 test('clicking the splash skips it', () => {
   renderAt('/')
-  fireEvent.click(screen.getByRole('heading', { name: 'Destinee Archive' }))
+  fireEvent.click(screen.getByRole('heading', { name: 'Bath Water Archive' }))
   act(() => vi.advanceTimersByTime(500))
   expect(homeIsShowing()).toBe(true)
 })

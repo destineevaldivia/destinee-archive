@@ -2,10 +2,8 @@
 :root {
   --color-bg: #f9f9f7;
   --color-text: #1a1a1a;
-  --color-title: #4a3a40;
 
   --font-nav: 'Italiana', serif;
-  --font-title: 'erotique-alternate', serif;
   --font-body: 'minion-pro', 'Times New Roman', Times, serif;
 }
 
@@ -37,10 +35,13 @@ nav a {
 
 h1 {
   margin: 72px 0 0;
-  font-family: var(--font-title);
-  font-weight: 400;
-  font-size: 56px;
-  color: var(--color-title);
+}
+
+.logo {
+  display: block;
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
 .splash {
@@ -270,7 +271,10 @@ footer button {
 @media (max-width: 840px) {
   h1 {
     margin-top: 48px;
-    font-size: 36px;
+  }
+
+  .logo {
+    width: 280px;
   }
 
   .project-list {

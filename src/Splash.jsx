@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Logo from './Logo'
 
 const SHOW_MS = 2500
 const FADE_MS = 500
@@ -29,7 +30,9 @@ function Splash({ onDone }) {
       className={leaving ? 'splash leaving' : 'splash'}
       onClick={() => setLeaving(true)}
     >
-      <h1>Destinee Archive</h1>
+      <h1>
+        <Logo />
+      </h1>
     </div>
   )
 }

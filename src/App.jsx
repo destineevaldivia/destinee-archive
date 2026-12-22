@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, Route, Routes, useLocation } from 'react-router'
 import About from './About'
+import Logo from './Logo'
 import ProjectList from './ProjectList'
 import ProjectPage from './ProjectPage'
 import Splash from './Splash'
@@ -42,7 +43,9 @@ function App() {
             About
           </Link>
         </nav>
-        <h1>Destinee Archive</h1>
+        <h1>
+          <Logo />
+        </h1>
       </header>
 
       <main>
