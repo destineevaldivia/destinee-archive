@@ -19,7 +19,7 @@ function renderAt(url) {
 test('the About nav link opens the about page', () => {
   // Start on a project page so the splash doesn't play
   renderAt('/projects/film-one')
-  fireEvent.click(screen.getByRole('link', { name: 'About' }))
+  fireEvent.click(screen.getByRole('link', { name: 'about' }))
 
   expect(screen.getByRole('link', { name: 'Instagram' }).getAttribute('href'))
     .toBe('https://www.instagram.com/dustyknees_/')
@@ -33,8 +33,8 @@ test('the nav marks About as the current page', () => {
   renderAt('/about')
   const nav = (name) => screen.getByRole('link', { name })
 
-  expect(nav('About').getAttribute('aria-current')).toBe('page')
-  expect(nav('Home').getAttribute('aria-current')).toBeNull()
+  expect(nav('about').getAttribute('aria-current')).toBe('page')
+  expect(nav('home').getAttribute('aria-current')).toBeNull()
 })
 
 test('clicking the email copies it and says copied', async () => {

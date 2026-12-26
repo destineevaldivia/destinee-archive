@@ -2,8 +2,8 @@
 :root {
   --color-bg: #f9f9f7;
   --color-text: #1a1a1a;
+  --color-accent: #9dae11;
 
-  --font-nav: 'Italiana', serif;
   --font-body: 'minion-pro', 'Times New Roman', Times, serif;
 }
 
@@ -22,19 +22,34 @@ header {
 
 nav {
   display: flex;
-  justify-content: center;
-  gap: 56px;
-  font-family: var(--font-nav);
-  font-size: 20px;
+  justify-content: space-between;
+  font-size: 17px;
 }
 
+/* Padding enlarges the tap area; the negative margin keeps the text in place */
 nav a {
+  margin: -12px;
+  padding: 12px;
   color: inherit;
   text-decoration: none;
 }
 
+nav a.active,
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline 2px var(--color-accent);
+  text-underline-offset: 4px;
+}
+
 h1 {
-  margin: 72px 0 0;
+  margin: 55px 0 0;
+}
+
+/* Shrink the link to the logo, so the space beside it isn't clickable */
+h1 a {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .logo {
@@ -71,7 +86,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 95px;
-  padding-top: 200px;
+  padding-top: 150px;
 }
 
 .project {
@@ -154,14 +169,10 @@ main {
   margin-left: 6px;
 }
 
-nav a,
 .project h2 a {
   transition: opacity 0.2s;
 }
 
-nav a.active,
-nav a:hover,
-nav a:focus-visible,
 .project h2 a:hover,
 .project h2 a:focus-visible {
   opacity: 0.5;

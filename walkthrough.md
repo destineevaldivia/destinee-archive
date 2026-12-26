@@ -106,21 +106,19 @@ Out (for now):
 4. About page
 
 **V0 open decisions** (settle when the step they depend on is done):
-- **Nav "Home":** keep it, or let the logo link home instead? (after logo)
-- **Current-page color:** try a complementary color instead of 50% lighter
-  for the current nav item. (after splash animation)
 - **Footer arrow:** replace ↑ with a custom-drawn one. (after logo)
 - **Title arrow:** keep Minion's `→` or try an alternative. (anytime)
 
 ## Status
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-26_
 - Live: https://destinee-archive.vercel.app (auto-deploys on push to `main`; tests gate each deploy)
-- Current step: V0.1 Logo, on `feat/logo`: logo and rename built; next is
-  the Vercel preview check, then merge. Illustrator files in `design/` are
+- Current step: header and nav styling, on `style/header-nav`: built; next
+  is the preview check, then merge. V0.1 Logo is merged. After this: discuss
+  and plan V0.2, the splash animation. Illustrator files in `design/` are
   git-ignored, so back them up elsewhere.
 - Notes: Visits to `/` open with a 2.5s splash (click or key skips).
-  Titles open `/projects/<slug>`; one shared page for now. Nav and titles
-  fade on hover. About has placeholder bio, 4 contacts and an empty space
+  Titles open `/projects/<slug>`; one shared page for now. Nav links
+  underline and titles fade on hover. About has placeholder bio, 4 contacts and an empty space
   reserved for a future animation. Below 840px, rows and contacts stack
   and the logo shrinks from 420px to 280px. Colors are eyeballed; swap in exact hex
   from Figma. `design/Hero.png` removed (export was blank).
@@ -130,6 +128,11 @@ _Last updated: 2026-12-21_
 
 ## Decisions log
 <!-- Context / Decision / Why. Newest at top. -->
+- **Header nav:** Green `#9dae11` text was too light to read (2.3:1) and
+  Italiana too thin → `home` far left, `about` far right, 17px Minion Pro in
+  dark text, green underline on the current, hovered or focused link; the
+  logo links home too → readable (16.5:1), green kept as the accent.
+  Italiana removed; differs from `Home.png`.
 - **Logo and name:** The logo says "Bath Water archive" and its bubble (the
   "i" dot) will be animated later → site renamed to Bath Water Archive, logo
   inlined as SVG in `src/Logo.jsx`, `#bubble` id kept → CSS can reach single

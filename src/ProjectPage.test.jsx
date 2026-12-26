@@ -32,8 +32,14 @@ test('clicking a project title opens that project page', () => {
 
 test('Home stays marked as current on a project page', () => {
   renderAt('/projects/film-one')
-  const home = screen.getByRole('link', { name: 'Home' })
+  const home = screen.getByRole('link', { name: 'home' })
   expect(home.getAttribute('aria-current')).toBe('page')
+})
+
+test('clicking the logo goes home', () => {
+  renderAt('/projects/film-one')
+  fireEvent.click(screen.getByRole('link', { name: 'Bath Water Archive' }))
+  expect(screen.getByRole('link', { name: 'Photo Two 2026' })).toBeTruthy()
 })
 
 test('an unknown project shows not found', () => {

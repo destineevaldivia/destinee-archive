@@ -33,18 +33,20 @@ function App() {
             className={onHome ? 'active' : undefined}
             aria-current={onHome ? 'page' : undefined}
           >
-            Home
+            home
           </Link>
           <Link
             to="/about"
             className={onAbout ? 'active' : undefined}
             aria-current={onAbout ? 'page' : undefined}
           >
-            About
+            about
           </Link>
         </nav>
         <h1>
-          <Logo />
+          <Link to="/">
+            <Logo />
+          </Link>
         </h1>
       </header>
 
